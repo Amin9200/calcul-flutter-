@@ -1,0 +1,6 @@
+services:
+  calculatrice-soa:
+    build: .
+    container_name: calculatrice-soa
+    ports:
+      - "8090:8090"
